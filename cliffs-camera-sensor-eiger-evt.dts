@@ -7,7 +7,7 @@
 #include <dt-bindings/interrupt-controller/arm-gic.h>
 #include <dt-bindings/regulator/qcom,rpmh-regulator-levels.h>
 
-#include "cliffs-camera-sensor-arcfox-common.dtsi"
+#include "cliffs-camera-sensor-eiger-common.dtsi"
 
 / {
 	model = "eiger";
