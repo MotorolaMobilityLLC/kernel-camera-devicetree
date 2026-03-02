@@ -228,6 +228,9 @@
 	qcom,max-current-ma = <1100>;
 	qcom,duration-ms = <350>;
 };
+&pmxr2230_torch0 {
+	qcom,max-current-ma = <150>;
+};
 
 &soc {
     /* uw s5kjns avdd */
